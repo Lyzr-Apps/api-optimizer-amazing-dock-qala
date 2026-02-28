@@ -1,0 +1,33 @@
+{
+  "agent_name": "Failure Alert Agent",
+  "agent_id": "69a23be627b2efe3a887db0e",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "alerts": [
+      {
+        "alert_id": "string",
+        "severity": "string",
+        "endpoint_name": "string",
+        "category": "string",
+        "error_message": "string",
+        "status_code": "string",
+        "root_cause": "string",
+        "suggested_fix": "string",
+        "timestamp": "string",
+        "is_recurring": "string"
+      }
+    ],
+    "health_summary": {
+      "total_checked": "string",
+      "healthy": "string",
+      "warnings": "string",
+      "critical": "string",
+      "overall_status": "string",
+      "check_timestamp": "string",
+      "next_check": "string"
+    },
+    "slack_notification_sent": "string"
+  }
+}

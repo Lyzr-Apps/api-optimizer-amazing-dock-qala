@@ -1,0 +1,60 @@
+{
+  "agent_name": "Failure Alert Agent",
+  "agent_id": "69a23be627b2efe3a887db0e",
+  "description": "Monitors endpoint health checks, detects failures, categorizes severity (critical/warning/info), generates human-readable failure reports with root cause suggestions, and posts alerts",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "alerts": [
+      {
+        "alert_id": "string",
+        "severity": "string",
+        "endpoint_name": "string",
+        "category": "string",
+        "error_message": "string",
+        "status_code": "string",
+        "root_cause": "string",
+        "suggested_fix": "string",
+        "timestamp": "string",
+        "is_recurring": "string"
+      }
+    ],
+    "health_summary": {
+      "total_checked": "string",
+      "healthy": "string",
+      "warnings": "string",
+      "critical": "string",
+      "overall_status": "string",
+      "check_timestamp": "string",
+      "next_check": "string"
+    },
+    "slack_notification_sent": "string"
+  },
+  "example_response": {
+    "alerts": [
+      {
+        "alert_id": "sample string",
+        "severity": "sample string",
+        "endpoint_name": "sample string",
+        "category": "sample string",
+        "error_message": "sample string",
+        "status_code": "sample string",
+        "root_cause": "sample string",
+        "suggested_fix": "sample string",
+        "timestamp": "sample string",
+        "is_recurring": "sample string"
+      }
+    ],
+    "health_summary": {
+      "total_checked": "sample string",
+      "healthy": "sample string",
+      "warnings": "sample string",
+      "critical": "sample string",
+      "overall_status": "sample string",
+      "check_timestamp": "sample string",
+      "next_check": "sample string"
+    },
+    "slack_notification_sent": "sample string"
+  }
+}

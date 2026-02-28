@@ -1,0 +1,52 @@
+{
+  "agent_name": "API Integration Agent",
+  "agent_id": "69a23bccbcf1183947825508",
+  "description": "Analyzes developer-provided API endpoint configurations (URLs, auth headers, payloads), validates connection parameters, tests endpoint responses, and reports pass/fail status with error diagnostics for each integration (KYC, payments, messaging, geolocation)",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "endpoint_results": [
+      {
+        "endpoint_name": "string",
+        "category": "string",
+        "url": "string",
+        "method": "string",
+        "status": "string",
+        "response_code": "string",
+        "response_time_ms": "string",
+        "diagnostics": "string",
+        "suggested_fix": "string"
+      }
+    ],
+    "summary": {
+      "total_endpoints": "string",
+      "passed": "string",
+      "failed": "string",
+      "overall_status": "string",
+      "recommendations": "string"
+    }
+  },
+  "example_response": {
+    "endpoint_results": [
+      {
+        "endpoint_name": "sample string",
+        "category": "sample string",
+        "url": "sample string",
+        "method": "sample string",
+        "status": "sample string",
+        "response_code": "sample string",
+        "response_time_ms": "sample string",
+        "diagnostics": "sample string",
+        "suggested_fix": "sample string"
+      }
+    ],
+    "summary": {
+      "total_endpoints": "sample string",
+      "passed": "sample string",
+      "failed": "sample string",
+      "overall_status": "sample string",
+      "recommendations": "sample string"
+    }
+  }
+}

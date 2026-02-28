@@ -1,0 +1,40 @@
+{
+  "agent_name": "Performance Monitor Agent",
+  "agent_id": "69a23bccbcf118394782550a",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "metrics": [
+      {
+        "endpoint_name": "string",
+        "category": "string",
+        "avg_response_time_ms": "string",
+        "p95_response_time_ms": "string",
+        "error_rate_percent": "string",
+        "throughput_rpm": "string",
+        "uptime_percent": "string",
+        "trend": "string",
+        "status": "string"
+      }
+    ],
+    "overall_health": {
+      "health_score": "string",
+      "total_endpoints": "string",
+      "healthy_count": "string",
+      "degraded_count": "string",
+      "down_count": "string",
+      "avg_latency_ms": "string",
+      "overall_error_rate": "string"
+    },
+    "recommendations": [
+      {
+        "priority": "string",
+        "category": "string",
+        "issue": "string",
+        "recommendation": "string",
+        "expected_impact": "string"
+      }
+    ]
+  }
+}

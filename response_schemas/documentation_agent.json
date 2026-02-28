@@ -1,0 +1,36 @@
+{
+  "agent_name": "Documentation Agent",
+  "agent_id": "69a23bcdf89af5d059caa2a1",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "documentation": {
+      "title": "string",
+      "generated_at": "string",
+      "version": "string",
+      "executive_summary": "string",
+      "sections": [
+        {
+          "section_title": "string",
+          "section_id": "string",
+          "content": "string",
+          "subsections": [
+            {
+              "title": "string",
+              "content": "string"
+            }
+          ]
+        }
+      ]
+    },
+    "checklist": [
+      {
+        "item": "string",
+        "category": "string",
+        "status": "string",
+        "notes": "string"
+      }
+    ]
+  }
+}

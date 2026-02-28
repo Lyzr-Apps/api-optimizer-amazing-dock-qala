@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Developer Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "api_integration_agent",
+      "type": "Agent",
+      "label": "API Integration Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "performance_monitor_agent",
+      "type": "Agent",
+      "label": "Performance Monitor Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "documentation_agent",
+      "type": "Agent",
+      "label": "Documentation Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "failure_alert_agent",
+      "type": "Agent",
+      "label": "Failure Alert Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Results Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "api_integration_agent" },
+    { "source": "input_node", "target": "performance_monitor_agent" },
+    { "source": "input_node", "target": "documentation_agent" },
+    { "source": "input_node", "target": "failure_alert_agent" },
+    { "source": "api_integration_agent", "target": "output_node" },
+    { "source": "performance_monitor_agent", "target": "output_node" },
+    { "source": "documentation_agent", "target": "output_node" },
+    { "source": "failure_alert_agent", "target": "output_node" }
+  ]
+}

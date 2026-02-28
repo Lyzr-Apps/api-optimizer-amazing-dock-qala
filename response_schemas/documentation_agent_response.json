@@ -1,0 +1,66 @@
+{
+  "agent_name": "Documentation Agent",
+  "agent_id": "69a23bcdf89af5d059caa2a1",
+  "description": "Generates structured API workflow documentation including endpoint maps, request/response schemas, authentication flows, dependency diagrams, and integration checklists",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "documentation": {
+      "title": "string",
+      "generated_at": "string",
+      "version": "string",
+      "executive_summary": "string",
+      "sections": [
+        {
+          "section_title": "string",
+          "section_id": "string",
+          "content": "string",
+          "subsections": [
+            {
+              "title": "string",
+              "content": "string"
+            }
+          ]
+        }
+      ]
+    },
+    "checklist": [
+      {
+        "item": "string",
+        "category": "string",
+        "status": "string",
+        "notes": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "documentation": {
+      "title": "sample string",
+      "generated_at": "sample string",
+      "version": "sample string",
+      "executive_summary": "sample string",
+      "sections": [
+        {
+          "section_title": "sample string",
+          "section_id": "sample string",
+          "content": "sample string",
+          "subsections": [
+            {
+              "title": "sample string",
+              "content": "sample string"
+            }
+          ]
+        }
+      ]
+    },
+    "checklist": [
+      {
+        "item": "sample string",
+        "category": "sample string",
+        "status": "sample string",
+        "notes": "sample string"
+      }
+    ]
+  }
+}

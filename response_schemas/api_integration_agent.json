@@ -1,0 +1,29 @@
+{
+  "agent_name": "API Integration Agent",
+  "agent_id": "69a23bccbcf1183947825508",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "endpoint_results": [
+      {
+        "endpoint_name": "string",
+        "category": "string",
+        "url": "string",
+        "method": "string",
+        "status": "string",
+        "response_code": "string",
+        "response_time_ms": "string",
+        "diagnostics": "string",
+        "suggested_fix": "string"
+      }
+    ],
+    "summary": {
+      "total_endpoints": "string",
+      "passed": "string",
+      "failed": "string",
+      "overall_status": "string",
+      "recommendations": "string"
+    }
+  }
+}

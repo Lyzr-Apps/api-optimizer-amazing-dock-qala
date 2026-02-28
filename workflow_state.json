@@ -1,0 +1,86 @@
+{
+  "agents": {
+    "api_integration_agent": {
+      "agent_id": "69a23bccbcf1183947825508",
+      "name": "API Integration Agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.2,
+      "top_p": 1,
+      "tools": [],
+      "has_schedule": false,
+      "image_output": false,
+      "voice_output": false,
+      "file_output": false
+    },
+    "performance_monitor_agent": {
+      "agent_id": "69a23bccbcf118394782550a",
+      "name": "Performance Monitor Agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "top_p": 1,
+      "tools": [],
+      "has_schedule": true,
+      "schedule_id": "69a23bf025d4d77f732effbd",
+      "schedule": {
+        "cron_expression": "*/30 * * * *",
+        "timezone": "UTC",
+        "is_active": false,
+        "message": "Run performance monitoring check on all configured API endpoints. Analyze response times, error rates, and throughput. Generate a comprehensive performance report with optimization recommendations."
+      },
+      "image_output": false,
+      "voice_output": false,
+      "file_output": false
+    },
+    "documentation_agent": {
+      "agent_id": "69a23bcdf89af5d059caa2a1",
+      "name": "Documentation Agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "tools": [],
+      "has_schedule": false,
+      "image_output": false,
+      "voice_output": false,
+      "file_output": false
+    },
+    "failure_alert_agent": {
+      "agent_id": "69a23be627b2efe3a887db0e",
+      "name": "Failure Alert Agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.2,
+      "top_p": 1,
+      "tools": ["SLACK_CHAT_POST_MESSAGE", "SLACK_FIND_CHANNELS"],
+      "has_schedule": true,
+      "schedule_id": "69a23bf025d4d77f732effbe",
+      "schedule": {
+        "cron_expression": "*/15 * * * *",
+        "timezone": "UTC",
+        "is_active": false,
+        "message": "Run health checks on all configured API endpoints. Detect any failures, categorize severity (critical/warning/info), and generate failure reports with root cause analysis and suggested fixes. Post critical alerts to configured Slack channel if available."
+      },
+      "image_output": false,
+      "voice_output": false,
+      "file_output": false
+    }
+  },
+  "schedules": {
+    "performance_monitor_schedule": {
+      "schedule_id": "69a23bf025d4d77f732effbd",
+      "agent_id": "69a23bccbcf118394782550a",
+      "cron_expression": "*/30 * * * *",
+      "timezone": "UTC",
+      "is_active": false
+    },
+    "failure_alert_schedule": {
+      "schedule_id": "69a23bf025d4d77f732effbe",
+      "agent_id": "69a23be627b2efe3a887db0e",
+      "cron_expression": "*/15 * * * *",
+      "timezone": "UTC",
+      "is_active": false
+    }
+  }
+}
